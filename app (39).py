@@ -62,7 +62,7 @@ QUIZ_QUESTIONS = [
     # --- PART A: PROBABILITY, REPLACEMENT, DICE & SIMULATION (HW #11 SKILLS) ---
     {
         "id": "q1",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q1. Experimental Probability (Card Draw)",
         "prompt": "A student draws **50 cards** with replacement from a standard 52-card deck and records **15 Diamonds**. What is the experimental probability $\\hat{P}(\\text{Diamond})$?",
         "placeholder": "Format: fraction, decimal, or % (e.g., 7/25 or 0.28)",
@@ -236,7 +236,7 @@ info_c1, info_c2 = st.columns(2)
 with info_c1:
     student_name = st.text_input("Student Full Name (required):", placeholder="First and Last Name", disabled=st.session_state.quiz_submitted)
 with info_c2:
-    class_period = st.selectbox("Class Period / Block:", ["Period 1", "Period 2", "Period 3", "Period 4", "Period 5", "Period 6", "Period 7"], disabled=st.session_state.quiz_submitted)
+    class_period = st.selectbox("Class Period / Block:", ["Period A", "Period B", "Period C", "Period D", "Period E", "Period F", "Period G"], disabled=st.session_state.quiz_submitted)
 
 st.divider()
 
