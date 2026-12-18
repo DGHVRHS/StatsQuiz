@@ -72,7 +72,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q2",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q2. Expected Count (Law of Large Numbers)",
         "prompt": "A class combines their card-drawing experiments into **800 total draws** with replacement from a fair 52-card deck. How many **Clubs** should they expect to observe?",
         "placeholder": "Enter a whole number (e.g., 140)",
@@ -82,7 +82,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q3",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q3. Mutually Exclusive Addition Rule",
         "prompt": "In a single draw from a fair deck, let $A$ be drawing a **Heart** and $B$ be drawing a **Spade**. If a student's experimental data gives $\\hat{P}(A) = 0.24$ and $\\hat{P}(B) = 0.29$, calculate $\\hat{P}(A \\text{ or } B)$.",
         "placeholder": "Format: decimal or % (e.g., 0.42 or 42%)",
@@ -92,7 +92,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q4",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q4. Complement Rule",
         "prompt": "Using a standard 52-card deck, let $F$ be drawing a **Face Card (J, Q, K)** ($P(F) = 12/52$). Find the theoretical probability of its complement, $P(F^C)$.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 17/52 or 0.327)",
@@ -102,7 +102,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q5",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q5. Two Draws WITH Replacement (Independent)",
         "prompt": "Two cards are drawn **WITH replacement** from a standard 52-card deck. Find the theoretical probability that the **first card is a Spade** AND the **second card is a Face Card (J, Q, K)**.",
         "placeholder": "Format: fraction or decimal (e.g., 5/52 or 0.096)",
@@ -112,7 +112,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q6",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q6. Two-Dice Sample Space (36 Outcomes)",
         "prompt": "Two fair 6-sided dice are rolled. Player X wins if the sum is **5 or 6**. What is the theoretical probability $P(\\text{Player X wins})$?",
         "placeholder": "Format: fraction, decimal, or % (e.g., 7/36 or 0.194)",
@@ -122,7 +122,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q7",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q7. Expected Value in Quality Control",
         "prompt": "A factory produces LED bulbs with a true defect rate of **$0.08$**. If a technician inspects a random batch of **50 bulbs**, how many defective bulbs should they expect to find?",
         "placeholder": "Enter a number (e.g., 9)",
@@ -132,7 +132,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q8",
-        "section": "Part A: Probability & Simulations (HW #11 Skills)",
+        "section": "Part A: Probability & Simulations ",
         "title": "Q8. Reading a Simulation Dotplot",
         "prompt": "In a **40-trial simulation** of shooting 10 free throws, the dotplot below displays the number of shots made per trial. Estimate the probability of making **8 or more shots** out of 10.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 5/40 or 0.125)",
@@ -144,7 +144,7 @@ QUIZ_QUESTIONS = [
     # --- PART B: TWO-WAY TABLES, GENERAL ADDITION RULE & CONDITIONAL PROBABILITY (HW #12 SKILLS) ---
     {
         "id": "q9",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q9. Joint Probability from Two-Way Table",
         "prompt": "Using the **200-student survey table** (Headphones $H$ vs. Bus $B$), find $P(H \\text{ and } B)$.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 45/200 or 0.225)",
@@ -154,7 +154,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q10",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q10. General Addition Rule P(H or B)",
         "prompt": "Using the **200-student survey table**, calculate $P(H \\text{ or } B)$ using $P(H) + P(B) - P(H \\text{ and } B)$.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 140/200 or 0.70)",
@@ -164,7 +164,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q11",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q11. Complement Intersection P(Hᶜ and Bᶜ)",
         "prompt": "Using the **200-student survey table**, find $P(H^C \\text{ and } B^C)$ (neither wears headphones nor rides the bus).",
         "placeholder": "Format: fraction, decimal, or % (e.g., 25/200 or 0.125)",
@@ -174,7 +174,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q12",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q12. Conditional Probability P(B | H)",
         "prompt": "Using the **200-student survey table**, calculate $P(B \\mid H)$ — the probability a student rides the bus **given** that they wear headphones.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 35/120 or 0.292)",
@@ -184,7 +184,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q13",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q13. Reverse Conditional Probability P(H | B)",
         "prompt": "Using the **200-student survey table**, calculate $P(H \\mid B)$ — the probability a student wears headphones **given** that they ride the bus.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 35/100 or 0.35)",
@@ -194,7 +194,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q14",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q14. Testing Independence",
         "prompt": "Based on the **200-student survey table**, are the events **$H$ (wears headphones)** and **$B$ (rides the bus)** independent? (Type **Yes** or **No**, and compare $P(B \\mid H)$ with $P(B)$.)",
         "placeholder": "Type Yes or No with brief reason",
@@ -204,7 +204,7 @@ QUIZ_QUESTIONS = [
     },
     {
         "id": "q15",
-        "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
+        "section": "Part B: Two-Way Tables & Conditional Probability ",
         "title": "Q15. Evaluating a Claim (Energy Drink & Fatigue Survey)",
         "prompt": "A coach surveys **200 athletes** about energy drinks ($E$) and practice fatigue ($F$): **80** drink energy drinks, **60** report fatigue, and **32** both drink energy drinks and report fatigue. Calculate the conditional probability **$P(F \\mid E)$**.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 18/80 or 0.225)",
