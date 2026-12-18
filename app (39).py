@@ -146,7 +146,7 @@ QUIZ_QUESTIONS = [
         "id": "q9",
         "section": "Part B: Two-Way Tables & Conditional Probability (HW #12 Skills)",
         "title": "Q9. Joint Probability from Two-Way Table",
-        "prompt": "Using the **200-student survey table** below (Headphones $H$ vs. Bus $B$), find $P(H \\text{ and } B)$.",
+        "prompt": "Using the **200-student survey table** (Headphones $H$ vs. Bus $B$), find $P(H \\text{ and } B)$.",
         "placeholder": "Format: fraction, decimal, or % (e.g., 45/200 or 0.225)",
         "check": lambda t: check_numeric(t, 60 / 200, tol=0.005),
         "answer_display": "60/200 = 0.30 (30%)",
@@ -229,7 +229,7 @@ if "submit_time" not in st.session_state:
 # ==============================================================================
 # HEADER & STUDENT INFO
 # ==============================================================================
-st.title("📝 Statistics Interactive Quiz (HW #11 & #12 Skills)")
+st.title("📝 Statistics Probability Quiz")
 st.caption("Complete all 15 questions below. **No right/wrong feedback is shown until you submit the entire quiz.**")
 
 info_c1, info_c2 = st.columns(2)
